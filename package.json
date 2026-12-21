@@ -1,0 +1,10 @@
+{
+  "name": "profile",
+  "private": true,
+  "type": "module",
+  "description": "Generates the cards and streak table on my GitHub profile from public data.",
+  "scripts": {
+    "generate": "node scripts/generate.mjs"
+  },
+  "license": "MIT"
+}

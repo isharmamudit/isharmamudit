@@ -1,0 +1,60 @@
+name: refresh profile
+
+on:
+  schedule:
+    # 02:30 UTC — 08:00 in IST, so the page is current before anyone looks.
+    - cron: "30 2 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# The job commits its own output, so it needs write access to the repository.
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild cards and the streak table
+        env:
+          # Lifts the API rate limit; the contribution calendar needs nothing.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate.mjs
+
+      - name: Build the 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate the contribution snake
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg
+            assets/snake-dark.svg?palette=github-dark
+
+      - name: Commit whatever changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          # Most days nothing moves; an empty commit would be noise in the log.
+          if git diff --staged --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "chore: refresh profile cards"
+            git push
+          fi
