@@ -114,7 +114,7 @@ export function languageCard(languages, theme) {
     title(24, 34, "Languages by bytes committed", t),
     segments.join("\n"),
     rows.join("\n"),
-    `<text x="24" y="${h - 16}" ${FONT} font-size="10" fill="${t.muted}">across ${languages.length} languages in public repositories</text>`
+    `<text x="24" y="${h - 16}" ${FONT} font-size="10" fill="${t.muted}">top ${top.length} of ${languages.length} languages, measured across public repositories</text>`
   ].join("\n"));
 }
 
