@@ -13,6 +13,18 @@ const api = async (path) => {
   if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
   const res = await fetch(`https://api.github.com${path}`, { headers });
+
+  if (res.status === 403 && res.headers.get("x-ratelimit-remaining") === "0") {
+    const reset = Number(res.headers.get("x-ratelimit-reset") || 0) * 1000;
+    const mins = reset ? Math.ceil((reset - Date.now()) / 60000) : null;
+    throw new Error(
+      "GitHub API rate limit reached" + (mins ? ` (resets in ~${mins} min)` : "") + ".\n" +
+      "  Unauthenticated requests are capped at 60/hour, and this reads one\n" +
+      "  endpoint per repository. Set a token to raise it to 5000/hour:\n" +
+      "    GITHUB_TOKEN=$(gh auth token) npm run generate\n" +
+      "  The workflow passes one automatically, so CI is unaffected."
+    );
+  }
   if (!res.ok) throw new Error(`GET ${path} -> ${res.status} ${await res.text()}`);
   return res.json();
 };

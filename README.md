@@ -124,7 +124,14 @@ So the cards are generated instead:
 | [`scripts/generate.mjs`](scripts/generate.mjs) | Runs both and splices the table above into this README |
 
 A [scheduled workflow](.github/workflows/refresh.yml) runs it daily and commits
-whatever changed.
+whatever changed. To run it yourself:
+
+```bash
+GITHUB_TOKEN=$(gh auth token) npm run generate
+```
+
+The token is only there for the rate limit — unauthenticated requests are
+capped at 60 an hour and this reads one endpoint per repository.
 
 **On the contribution calendar.** The tidy way to read it is the GraphQL
 `contributionsCollection`, but that needs a personal access token with
