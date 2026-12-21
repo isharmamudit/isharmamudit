@@ -33,36 +33,36 @@ are typed in by hand.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/challenge-dark.svg" />
-    <img src="assets/challenge-light.svg" alt="Progress through the 365-day build streak" width="430" />
+    <img src="assets/challenge-light.svg" alt="Progress through the 365-day build streak" width="400" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
-    <img src="assets/languages-light.svg" alt="Languages by bytes committed" width="430" />
+    <img src="assets/languages-light.svg" alt="Languages by bytes committed" width="400" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-    <img src="assets/stats-light.svg" alt="Contributions, current streak and longest streak" width="880" />
+    <img src="assets/stats-light.svg" alt="Contributions, current streak and longest streak" width="820" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg" />
-    <img src="assets/calendar-light.svg" alt="Contribution calendar for the past year" width="880" />
+    <img src="assets/calendar-light.svg" alt="Contribution calendar for the past year" width="820" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg" />
-    <img src="assets/rhythm-light.svg" alt="Contributions by day of week" width="430" />
+    <img src="assets/rhythm-light.svg" alt="Contributions by day of week" width="400" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/repos-dark.svg" />
-    <img src="assets/repos-light.svg" alt="Most recently pushed repositories" width="430" />
+    <img src="assets/repos-light.svg" alt="Most recently pushed repositories" width="400" />
   </picture>
 </p>
 

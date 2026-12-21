@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="268" viewBox="0 0 430 268" role="img" aria-label="Languages by bytes committed">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="Languages by bytes committed">
 <defs></defs>
-<rect x="0.5" y="0.5" width="429" height="267" rx="18" fill="#FFFFFF" stroke="#D2D2D7"/>
+<rect x="0.5" y="0.5" width="399" height="267" rx="18" fill="#FFFFFF" stroke="#D2D2D7"/>
 <text x="28" y="38" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">Languages</text>
-<clipPath id="barclip"><rect x="28" y="58" width="374" height="10" rx="5"/></clipPath>
-<g clip-path="url(#barclip)"><rect x="28" y="58" width="374" height="10" fill="#F2F2F7"/><rect x="28.0" y="58" width="165.2" height="10" fill="#3178c6"/><rect x="193.2" y="58" width="156.9" height="10" fill="#f1e05a"/><rect x="350.1" y="58" width="41.1" height="10" fill="#e34c26"/><rect x="391.2" y="58" width="10.0" height="10" fill="#563d7c"/><rect x="401.2" y="58" width="3.0" height="10" fill="#89e051"/><rect x="404.2" y="58" width="0.0" height="10" fill="#AEAEB2"/></g>
+<clipPath id="barclip"><rect x="28" y="58" width="344" height="10" rx="5"/></clipPath>
+<g clip-path="url(#barclip)"><rect x="28" y="58" width="344" height="10" fill="#F2F2F7"/><rect x="28.0" y="58" width="152.0" height="10" fill="#3178c6"/><rect x="180.0" y="58" width="144.3" height="10" fill="#f1e05a"/><rect x="324.3" y="58" width="37.8" height="10" fill="#e34c26"/><rect x="362.1" y="58" width="9.2" height="10" fill="#563d7c"/><rect x="371.2" y="58" width="3.0" height="10" fill="#89e051"/><rect x="374.2" y="58" width="0.0" height="10" fill="#AEAEB2"/></g>
 
   <rect x="28" y="99" width="10" height="10" rx="3" fill="#3178c6"/>
   <text x="46" y="108" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#1D1D1F">TypeScript</text>
-  <text x="402" y="108" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">44.2%</text>
+  <text x="372" y="108" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">44.2%</text>
 
   <rect x="28" y="124" width="10" height="10" rx="3" fill="#f1e05a"/>
   <text x="46" y="133" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#1D1D1F">JavaScript</text>
-  <text x="402" y="133" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">41.9%</text>
+  <text x="372" y="133" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">41.9%</text>
 
   <rect x="28" y="149" width="10" height="10" rx="3" fill="#e34c26"/>
   <text x="46" y="158" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#1D1D1F">HTML</text>
-  <text x="402" y="158" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">11.0%</text>
+  <text x="372" y="158" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">11.0%</text>
 
   <rect x="28" y="174" width="10" height="10" rx="3" fill="#563d7c"/>
   <text x="46" y="183" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#1D1D1F">CSS</text>
-  <text x="402" y="183" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">2.7%</text>
+  <text x="372" y="183" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">2.7%</text>
 
   <rect x="28" y="199" width="10" height="10" rx="3" fill="#89e051"/>
   <text x="46" y="208" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#1D1D1F">Shell</text>
-  <text x="402" y="208" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">0.2%</text>
+  <text x="372" y="208" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#6E6E73" text-anchor="end">0.2%</text>
 <text x="28" y="246" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="start">by bytes committed · top 5 of 6</text>
 </svg>

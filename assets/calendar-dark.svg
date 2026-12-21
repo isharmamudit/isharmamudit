@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Contribution calendar for the past year">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="236" viewBox="0 0 820 236" role="img" aria-label="Contribution calendar for the past year">
 <defs></defs>
-<rect x="0.5" y="0.5" width="879" height="235" rx="18" fill="#1C1C1E" stroke="#38383A"/>
+<rect x="0.5" y="0.5" width="819" height="235" rx="18" fill="#1C1C1E" stroke="#38383A"/>
 <text x="28" y="38" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#F5F5F7">The past year</text>
 <text x="28" y="56" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="start">14 active days of 371</text>
 <text x="58.4" y="78" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98989D">Jan</text>
@@ -386,7 +386,7 @@
 <rect x="782.6" y="118.4" width="11" height="11" rx="2.5" fill="#2C2C2E"/>
 <rect x="782.6" y="132.6" width="11" height="11" rx="2.5" fill="#2C2C2E"/>
 <rect x="782.6" y="146.8" width="11" height="11" rx="2.5" fill="#2C2C2E"/>
-<text x="718" y="215" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98989D" text-anchor="end">less</text>
-<rect x="732" y="206" width="11" height="11" rx="2.5" fill="#2C2C2E"/><rect x="747" y="206" width="11" height="11" rx="2.5" fill="#4d2f5e"/><rect x="762" y="206" width="11" height="11" rx="2.5" fill="#763e93"/><rect x="777" y="206" width="11" height="11" rx="2.5" fill="#9e4ec8"/><rect x="792" y="206" width="11" height="11" rx="2.5" fill="#bf5af2"/>
-<text x="852" y="215" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98989D" text-anchor="end">more</text>
+<text x="658" y="215" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98989D" text-anchor="end">less</text>
+<rect x="672" y="206" width="11" height="11" rx="2.5" fill="#2C2C2E"/><rect x="687" y="206" width="11" height="11" rx="2.5" fill="#4d2f5e"/><rect x="702" y="206" width="11" height="11" rx="2.5" fill="#763e93"/><rect x="717" y="206" width="11" height="11" rx="2.5" fill="#9e4ec8"/><rect x="732" y="206" width="11" height="11" rx="2.5" fill="#bf5af2"/>
+<text x="792" y="215" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98989D" text-anchor="end">more</text>
 </svg>

@@ -8,8 +8,12 @@ import { THEMES, FONT, TYPE, esc, card, label, sub, fmt, niceDate, tint } from "
 
 export { THEMES };
 
-const W_WIDE = 880;
-const W_HALF = 430;
+/* The profile README column is 846px at its widest — narrower than a repo
+ * page, because the profile has a sidebar. Two 430px cards plus the whitespace
+ * between two inline images came to more than that, so every pair wrapped and
+ * the layout was a single column no matter how wide the window. */
+const W_WIDE = 820;
+const W_HALF = 400;
 
 /* GitHub's language colours, so the bar matches the one people already know
  * from the repository list. */
