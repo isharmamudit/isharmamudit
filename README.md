@@ -5,12 +5,12 @@
 
 <p align="center">
   <a href="https://github.com/isharmamudit?tab=repositories">
-    <img alt="Repositories" src="https://img.shields.io/badge/repositories-browse-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
+    <img alt="Repositories" src="https://img.shields.io/badge/Repositories-5E5CE6?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/isharmamudit?tab=followers">
-    <img alt="Followers" src="https://img.shields.io/github/followers/isharmamudit?style=for-the-badge&color=f472b6&labelColor=24292f" />
+    <img alt="Followers" src="https://img.shields.io/github/followers/isharmamudit?style=flat-square&label=Followers&color=48484A&labelColor=48484A" />
   </a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=isharmamudit&style=for-the-badge&color=22d3ee&label=PROFILE+VIEWS" />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=isharmamudit&style=flat-square&color=48484A&label=Views" />
 </p>
 
 <!--
@@ -90,16 +90,16 @@ are typed in by hand.
 ## Tools I reach for
 
 <p align="center">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=000" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=fff" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=fff" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5fa04e?style=flat-square&logo=nodedotjs&logoColor=fff" />
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=fff" />
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=fff" />
-  <img alt="Shell" src="https://img.shields.io/badge/Shell-89e051?style=flat-square&logo=gnubash&logoColor=000" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=fff" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square&logo=githubactions&logoColor=fff" />
-  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-222?style=flat-square&logo=github&logoColor=fff" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-2C2C2E?style=flat-square&logo=javascript&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2C2C2E?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-2C2C2E?style=flat-square&logo=python&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-2C2C2E?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-2C2C2E?style=flat-square&logo=html5&logoColor=white" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-2C2C2E?style=flat-square&logo=css3&logoColor=white" />
+  <img alt="Shell" src="https://img.shields.io/badge/Shell-2C2C2E?style=flat-square&logo=gnubash&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-2C2C2E?style=flat-square&logo=git&logoColor=white" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2C2C2E?style=flat-square&logo=githubactions&logoColor=white" />
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2C2C2E?style=flat-square&logo=github&logoColor=white" />
 </p>
 
 ---
