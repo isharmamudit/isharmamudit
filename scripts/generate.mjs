@@ -7,7 +7,10 @@
 
 import { writeFile, readFile } from "node:fs/promises";
 import { allContributions, streaks, profile, challengeDays } from "./github.mjs";
-import { statsCard, languageCard, challengeCard, bannerCard } from "./svg.mjs";
+import {
+  statsCard, languageCard, challengeCard, bannerCard,
+  calendarCard, rhythmCard, reposCard
+} from "./svg.mjs";
 
 const USER = process.env.PROFILE_USER || "isharmamudit";
 const TARGET = 365;
@@ -58,8 +61,11 @@ const main = async () => {
     await writeFile(`assets/languages-${theme}.svg`, languageCard(p.languages, theme));
     await writeFile(`assets/challenge-${theme}.svg`, challengeCard(challenge, TARGET, theme));
     await writeFile(`assets/banner-${theme}.svg`, bannerCard(NAME, TAGLINE, theme));
+    await writeFile(`assets/calendar-${theme}.svg`, calendarCard(days, theme));
+    await writeFile(`assets/rhythm-${theme}.svg`, rhythmCard(days, theme));
+    await writeFile(`assets/repos-${theme}.svg`, reposCard(p.repos, theme));
   }
-  process.stdout.write("  wrote 8 cards\n");
+  process.stdout.write("  wrote 14 cards\n");
 
   // Splice the generated table into the README, leaving the rest alone.
   const readme = await readFile("README.md", "utf8");
