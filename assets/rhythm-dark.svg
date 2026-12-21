@@ -7,7 +7,7 @@
   <rect x="36.0" y="82.0" width="30" height="92.0" rx="6" fill="#BF5AF2"/>
   <text x="51.0" y="192" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#F5F5F7" text-anchor="middle">Sun</text>
 
-  <rect x="90.7" y="155.6" width="30" height="18.4" rx="6" fill="#2C2C2E"/>
+  <rect x="90.7" y="152.5" width="30" height="21.5" rx="6" fill="#2C2C2E"/>
   <text x="105.7" y="192" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#98989D" text-anchor="middle">Mon</text>
 
   <rect x="145.3" y="164.8" width="30" height="9.2" rx="6" fill="#2C2C2E"/>
