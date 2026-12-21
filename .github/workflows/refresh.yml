@@ -1,11 +1,13 @@
 name: refresh profile
 
+# Deliberately not triggered on push. It commits its own output, so a push
+# trigger means every commit is followed by a bot commit, which then conflicts
+# with the next local push — an endless rebase for no benefit. The generator is
+# run locally while editing, and this keeps it fresh in between.
 on:
   schedule:
     # 02:30 UTC — 08:00 in IST, so the page is current before anyone looks.
     - cron: "30 2 * * *"
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # The job commits its own output, so it needs write access to the repository.
