@@ -54,7 +54,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 5 of 365** — most recently [glimmer](https://github.com/isharmamudit/glimmer).
+**Day 6 of 365** — most recently [isharmamudit](https://github.com/isharmamudit/isharmamudit).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -63,6 +63,7 @@ are typed in by hand.
 | `003` | **[deadweight](https://github.com/isharmamudit/deadweight)** | An MCP server that tells an agent what a dependency actually costs — before it recommends it. | `JavaScript` |
 | `004` | **[packfit](https://github.com/isharmamudit/packfit)** | Fit a repository into a context window. Ranks files by relevance, packs them to a token budget, and tells you what it left out. | `JavaScript` |
 | `005` | **[glimmer](https://github.com/isharmamudit/glimmer)** · [live](https://isharmamudit.github.io/glimmer/) | A path tracer that runs in your browser. No WebGL, no libraries — every pixel traced in JavaScript, one bouncing ray at a time. | `JavaScript` |
+| `006` | **[isharmamudit](https://github.com/isharmamudit/isharmamudit)** | My GitHub profile. Every card on it is generated from public data by the scripts in this repo — no hosted stat widgets. | `JavaScript` |
 
 <!-- CHALLENGE:END -->
 

@@ -3,8 +3,8 @@
 <text x="24" y="34" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#656d76" letter-spacing="0.6">365-DAY BUILD STREAK</text>
 <circle cx="92" cy="132" r="46" fill="none" stroke="#eaeef2" stroke-width="9"/>
 <circle cx="92" cy="132" r="46" fill="none" stroke="#8250df" stroke-width="9" stroke-linecap="round"
-       stroke-dasharray="3.96 289.03" transform="rotate(-90 92 132)"/>
-<text x="92" y="136" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,monospace" font-size="28" font-weight="700" fill="#1f2328" text-anchor="middle">5</text>
+       stroke-dasharray="4.75 289.03" transform="rotate(-90 92 132)"/>
+<text x="92" y="136" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,monospace" font-size="28" font-weight="700" fill="#1f2328" text-anchor="middle">6</text>
 <text x="92" y="156" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#656d76" text-anchor="middle">of 365</text>
 <text x="196" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#1f2328">One new public repository</text>
 <text x="196" y="95" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#656d76">every single day.</text>
@@ -13,7 +13,7 @@
 <rect x="224" y="104" width="11" height="11" rx="2.5" fill="#8250df"/>
 <rect x="238" y="104" width="11" height="11" rx="2.5" fill="#8250df"/>
 <rect x="252" y="104" width="11" height="11" rx="2.5" fill="#8250df"/>
-<rect x="266" y="104" width="11" height="11" rx="2.5" fill="#eaeef2"/>
+<rect x="266" y="104" width="11" height="11" rx="2.5" fill="#8250df"/>
 <rect x="280" y="104" width="11" height="11" rx="2.5" fill="#eaeef2"/>
 <rect x="294" y="104" width="11" height="11" rx="2.5" fill="#eaeef2"/>
 <rect x="308" y="104" width="11" height="11" rx="2.5" fill="#eaeef2"/>
