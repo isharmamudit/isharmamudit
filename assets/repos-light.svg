@@ -6,26 +6,26 @@
 
   <rect x="28" y="80" width="9" height="9" rx="2.5" fill="#f1e05a"/>
   <text x="45" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#1D1D1F">isharmamudit</text>
-  <text x="372" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">1m ago</text>
+  <text x="372" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">18h ago</text>
   <line x1="28" y1="99" x2="372" y2="99" stroke="#E5E5EA" stroke-opacity="0.5"/>
 
   <rect x="28" y="109" width="9" height="9" rx="2.5" fill="#f1e05a"/>
   <text x="45" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#1D1D1F">glimmer</text>
-  <text x="372" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">23h ago</text>
+  <text x="372" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">2d ago</text>
   <line x1="28" y1="128" x2="372" y2="128" stroke="#E5E5EA" stroke-opacity="0.5"/>
 
   <rect x="28" y="138" width="9" height="9" rx="2.5" fill="#f1e05a"/>
   <text x="45" y="148" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#1D1D1F">packfit</text>
-  <text x="372" y="148" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">2d ago</text>
+  <text x="372" y="148" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">3d ago</text>
   <line x1="28" y1="157" x2="372" y2="157" stroke="#E5E5EA" stroke-opacity="0.5"/>
 
   <rect x="28" y="167" width="9" height="9" rx="2.5" fill="#f1e05a"/>
   <text x="45" y="177" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#1D1D1F">deadweight</text>
-  <text x="372" y="177" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">3d ago</text>
+  <text x="372" y="177" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">4d ago</text>
   <line x1="28" y1="186" x2="372" y2="186" stroke="#E5E5EA" stroke-opacity="0.5"/>
 
   <rect x="28" y="196" width="9" height="9" rx="2.5" fill="#89e051"/>
   <text x="45" y="206" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#1D1D1F">unhappy-path</text>
-  <text x="372" y="206" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">4d ago</text>
+  <text x="372" y="206" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="end">5d ago</text>
   
 </svg>
