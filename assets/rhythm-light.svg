@@ -10,7 +10,7 @@
   <rect x="85.7" y="146.4" width="30" height="27.6" rx="6" fill="#F2F2F7"/>
   <text x="100.7" y="192" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73" text-anchor="middle">Mon</text>
 
-  <rect x="135.3" y="164.8" width="30" height="9.2" rx="6" fill="#F2F2F7"/>
+  <rect x="135.3" y="158.7" width="30" height="15.3" rx="6" fill="#F2F2F7"/>
   <text x="150.3" y="192" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73" text-anchor="middle">Tue</text>
 
   <rect x="185.0" y="161.7" width="30" height="12.3" rx="6" fill="#F2F2F7"/>

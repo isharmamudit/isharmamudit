@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 6 of 365** — most recently [isharmamudit](https://github.com/isharmamudit/isharmamudit).
+**Day 7 of 365** — most recently [sudoku](https://github.com/isharmamudit/sudoku).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -82,6 +82,7 @@ are typed in by hand.
 | `004` | **[packfit](https://github.com/isharmamudit/packfit)** | Fit a repository into a context window. Ranks files by relevance, packs them to a token budget, and tells you what it left out. | `JavaScript` |
 | `005` | **[glimmer](https://github.com/isharmamudit/glimmer)** · [live](https://isharmamudit.github.io/glimmer/) | A path tracer that runs in your browser. No WebGL, no libraries — every pixel traced in JavaScript, one bouncing ray at a time. | `JavaScript` |
 | `006` | **[isharmamudit](https://github.com/isharmamudit/isharmamudit)** | My GitHub profile. Every card on it is generated from public data by the scripts in this repo — no hosted stat widgets. | `JavaScript` |
+| `007` | **[sudoku](https://github.com/isharmamudit/sudoku)** · [live](https://isharmamudit.github.io/sudoku/) | A sudoku that grades puzzles by the techniques they need, not the clue count — and explains every hint instead of revealing the answer. | `JavaScript` |
 
 <!-- CHALLENGE:END -->
 

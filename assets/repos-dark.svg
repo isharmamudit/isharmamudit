@@ -2,30 +2,30 @@
 <defs></defs>
 <rect x="0.5" y="0.5" width="399" height="235" rx="18" fill="#1C1C1E" stroke="#38383A"/>
 <text x="28" y="38" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#F5F5F7">Recently pushed</text>
-<text x="28" y="58" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="start">12 public repositories</text>
+<text x="28" y="58" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="start">13 public repositories</text>
 
   <rect x="28" y="80" width="9" height="9" rx="2.5" fill="#f1e05a"/>
-  <text x="45" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">isharmamudit</text>
-  <text x="372" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">18h ago</text>
+  <text x="45" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">sudoku</text>
+  <text x="372" y="90" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">17h ago</text>
   <line x1="28" y1="99" x2="372" y2="99" stroke="#48484A" stroke-opacity="0.5"/>
 
   <rect x="28" y="109" width="9" height="9" rx="2.5" fill="#f1e05a"/>
-  <text x="45" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">glimmer</text>
-  <text x="372" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">2d ago</text>
+  <text x="45" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">isharmamudit</text>
+  <text x="372" y="119" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">24h ago</text>
   <line x1="28" y1="128" x2="372" y2="128" stroke="#48484A" stroke-opacity="0.5"/>
 
   <rect x="28" y="138" width="9" height="9" rx="2.5" fill="#f1e05a"/>
-  <text x="45" y="148" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">packfit</text>
+  <text x="45" y="148" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">glimmer</text>
   <text x="372" y="148" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">3d ago</text>
   <line x1="28" y1="157" x2="372" y2="157" stroke="#48484A" stroke-opacity="0.5"/>
 
   <rect x="28" y="167" width="9" height="9" rx="2.5" fill="#f1e05a"/>
-  <text x="45" y="177" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">deadweight</text>
+  <text x="45" y="177" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">packfit</text>
   <text x="372" y="177" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">4d ago</text>
   <line x1="28" y1="186" x2="372" y2="186" stroke="#48484A" stroke-opacity="0.5"/>
 
-  <rect x="28" y="196" width="9" height="9" rx="2.5" fill="#89e051"/>
-  <text x="45" y="206" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">unhappy-path</text>
+  <rect x="28" y="196" width="9" height="9" rx="2.5" fill="#f1e05a"/>
+  <text x="45" y="206" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7">deadweight</text>
   <text x="372" y="206" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">5d ago</text>
   
 </svg>
