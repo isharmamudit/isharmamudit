@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 7 of 365** — most recently [sudoku](https://github.com/isharmamudit/sudoku).
+**Day 9 of 365** — most recently [thompson](https://github.com/isharmamudit/thompson).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -83,6 +83,8 @@ are typed in by hand.
 | `005` | **[glimmer](https://github.com/isharmamudit/glimmer)** · [live](https://isharmamudit.github.io/glimmer/) | A path tracer that runs in your browser. No WebGL, no libraries — every pixel traced in JavaScript, one bouncing ray at a time. | `JavaScript` |
 | `006` | **[isharmamudit](https://github.com/isharmamudit/isharmamudit)** | My GitHub profile. Every card on it is generated from public data by the scripts in this repo — no hosted stat widgets. | `JavaScript` |
 | `007` | **[sudoku](https://github.com/isharmamudit/sudoku)** · [live](https://isharmamudit.github.io/sudoku/) | A sudoku that grades puzzles by the techniques they need, not the clue count — and explains every hint instead of revealing the answer. | `JavaScript` |
+| `008` | **[span](https://github.com/isharmamudit/span)** · [live](https://isharmamudit.github.io/span/) | Linear algebra written from scratch — LU, QR, SVD, eigenvalues, zero dependencies — with the geometry made visible. | `JavaScript` |
+| `009` | **[thompson](https://github.com/isharmamudit/thompson)** · [live](https://isharmamudit.github.io/thompson/) | A regular expression engine that cannot catastrophically backtrack — Thompson NFA construction, zero dependencies, with the state machine made visible. | `JavaScript` |
 
 <!-- CHALLENGE:END -->
 

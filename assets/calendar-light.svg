@@ -2,7 +2,7 @@
 <defs></defs>
 <rect x="0.5" y="0.5" width="819" height="235" rx="18" fill="#FFFFFF" stroke="#D2D2D7"/>
 <text x="28" y="38" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">The past year</text>
-<text x="28" y="56" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="start">15 active days of 371</text>
+<text x="28" y="56" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="start">16 active days of 371</text>
 <text x="58.4" y="78" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">Jan</text>
 <text x="115.2" y="78" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">Feb</text>
 <text x="172.0" y="78" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">Mar</text>
@@ -145,8 +145,8 @@
 <rect x="285.6" y="175.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="299.8" y="90.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="299.8" y="104.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="299.8" y="118.4" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
-<rect x="299.8" y="132.6" width="11" height="11" rx="2.5" fill="#bf75e5"/>
+<rect x="299.8" y="118.4" width="11" height="11" rx="2.5" fill="#e7cbf5"/>
+<rect x="299.8" y="132.6" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
 <rect x="299.8" y="146.8" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="299.8" y="161.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="299.8" y="175.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
@@ -198,21 +198,21 @@
 <rect x="399.2" y="132.6" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="399.2" y="146.8" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="399.2" y="161.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="399.2" y="175.2" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
+<rect x="399.2" y="175.2" width="11" height="11" rx="2.5" fill="#e7cbf5"/>
 <rect x="413.4" y="90.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="413.4" y="104.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="413.4" y="118.4" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="413.4" y="132.6" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="413.4" y="146.8" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="413.4" y="161.0" width="11" height="11" rx="2.5" fill="#bf75e5"/>
+<rect x="413.4" y="161.0" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
 <rect x="413.4" y="175.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="427.6" y="90.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="427.6" y="104.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="427.6" y="118.4" width="11" height="11" rx="2.5" fill="#bf75e5"/>
+<rect x="427.6" y="118.4" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
 <rect x="427.6" y="132.6" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="427.6" y="146.8" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="427.6" y="161.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="427.6" y="175.2" width="11" height="11" rx="2.5" fill="#af52de"/>
+<rect x="427.6" y="175.2" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
 <rect x="441.8" y="90.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="441.8" y="104.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="441.8" y="118.4" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
@@ -310,7 +310,7 @@
 <rect x="626.4" y="132.6" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="626.4" y="146.8" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="626.4" y="161.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="626.4" y="175.2" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
+<rect x="626.4" y="175.2" width="11" height="11" rx="2.5" fill="#e7cbf5"/>
 <rect x="640.6" y="90.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="640.6" y="104.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="640.6" y="118.4" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
@@ -370,14 +370,14 @@
 <rect x="754.2" y="90.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="754.2" y="104.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="754.2" y="118.4" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
-<rect x="754.2" y="132.6" width="11" height="11" rx="2.5" fill="#bf75e5"/>
+<rect x="754.2" y="132.6" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
 <rect x="754.2" y="146.8" width="11" height="11" rx="2.5" fill="#af52de"/>
-<rect x="754.2" y="161.0" width="11" height="11" rx="2.5" fill="#bf75e5"/>
-<rect x="754.2" y="175.2" width="11" height="11" rx="2.5" fill="#af52de"/>
-<rect x="768.4" y="90.0" width="11" height="11" rx="2.5" fill="#bf75e5"/>
+<rect x="754.2" y="161.0" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
+<rect x="754.2" y="175.2" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
+<rect x="768.4" y="90.0" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
 <rect x="768.4" y="104.2" width="11" height="11" rx="2.5" fill="#af52de"/>
-<rect x="768.4" y="118.4" width="11" height="11" rx="2.5" fill="#bf75e5"/>
-<rect x="768.4" y="132.6" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
+<rect x="768.4" y="118.4" width="11" height="11" rx="2.5" fill="#d3a0ed"/>
+<rect x="768.4" y="132.6" width="11" height="11" rx="2.5" fill="#af52de"/>
 <rect x="768.4" y="146.8" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="768.4" y="161.0" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
 <rect x="768.4" y="175.2" width="11" height="11" rx="2.5" fill="#F2F2F7"/>
