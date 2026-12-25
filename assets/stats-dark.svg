@@ -5,16 +5,16 @@
 <line x1="273.3333333333333" y1="52" x2="273.3333333333333" y2="152" stroke="#48484A" stroke-opacity="0.8"/>
 <line x1="546.6666666666666" y1="52" x2="546.6666666666666" y2="152" stroke="#48484A" stroke-opacity="0.8"/>
 
-  <text x="136.66666666666666" y="94" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.1" fill="#F5F5F7" text-anchor="middle">79</text>
+  <text x="136.66666666666666" y="94" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.1" fill="#F5F5F7" text-anchor="middle">82</text>
   <text x="136.66666666666666" y="122" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7" text-anchor="middle">Contributions</text>
   <text x="136.66666666666666" y="142" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="middle">since 4 Oct 2024</text>
 
-  <text x="410" y="94" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.1" fill="#BF5AF2" text-anchor="middle">8</text>
+  <text x="410" y="94" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.1" fill="#BF5AF2" text-anchor="middle">9</text>
   <text x="410" y="122" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7" text-anchor="middle">Current streak</text>
-  <text x="410" y="142" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="middle">16 Dec – 23 Dec</text>
+  <text x="410" y="142" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="middle">16 Dec – 24 Dec</text>
 
-  <text x="683.3333333333334" y="94" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.1" fill="#F5F5F7" text-anchor="middle">8</text>
+  <text x="683.3333333333334" y="94" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="600" letter-spacing="-1.1" fill="#F5F5F7" text-anchor="middle">9</text>
   <text x="683.3333333333334" y="122" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#F5F5F7" text-anchor="middle">Longest streak</text>
-  <text x="683.3333333333334" y="142" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="middle">16 Dec – 23 Dec</text>
+  <text x="683.3333333333334" y="142" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="middle">16 Dec – 24 Dec</text>
 <text x="792" y="170" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#98989D" text-anchor="end">measured from the public contribution calendar</text>
 </svg>

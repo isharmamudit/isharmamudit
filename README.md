@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 9 of 365** — most recently [thompson](https://github.com/isharmamudit/thompson).
+**Day 10 of 365** — most recently [keel](https://github.com/isharmamudit/keel).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -85,6 +85,7 @@ are typed in by hand.
 | `007` | **[sudoku](https://github.com/isharmamudit/sudoku)** · [live](https://isharmamudit.github.io/sudoku/) | A sudoku that grades puzzles by the techniques they need, not the clue count — and explains every hint instead of revealing the answer. | `JavaScript` |
 | `008` | **[span](https://github.com/isharmamudit/span)** · [live](https://isharmamudit.github.io/span/) | Linear algebra written from scratch — LU, QR, SVD, eigenvalues, zero dependencies — with the geometry made visible. | `JavaScript` |
 | `009` | **[thompson](https://github.com/isharmamudit/thompson)** · [live](https://isharmamudit.github.io/thompson/) | A regular expression engine that cannot catastrophically backtrack — Thompson NFA construction, zero dependencies, with the state machine made visible. | `JavaScript` |
+| `010` | **[keel](https://github.com/isharmamudit/keel)** | A small SQL database in pure Python that survives being killed: B+tree, write-ahead log, and 1,000 simulated power failures with zero lost commits. | `Python` |
 
 <!-- CHALLENGE:END -->
 

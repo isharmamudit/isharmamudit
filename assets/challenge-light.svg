@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="9 of 365 days shipped">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="10 of 365 days shipped">
 <defs></defs>
 <rect x="0.5" y="0.5" width="399" height="267" rx="18" fill="#FFFFFF" stroke="#D2D2D7"/>
 <text x="28" y="38" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">365-day build streak</text>
 <text x="28" y="58" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="start">One new public repository, every day</text>
 <circle cx="108" cy="150" r="54" fill="none" stroke="#F2F2F7" stroke-width="11"/>
 <circle cx="108" cy="150" r="54" fill="none" stroke="#AF52DE" stroke-width="11" stroke-linecap="round"
-       stroke-dasharray="8.37 339.29" transform="rotate(-90 108 150)"/>
-<text x="108" y="156" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="-0.6" fill="#1D1D1F" text-anchor="middle">9</text>
+       stroke-dasharray="9.30 339.29" transform="rotate(-90 108 150)"/>
+<text x="108" y="156" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="-0.6" fill="#1D1D1F" text-anchor="middle">10</text>
 <text x="108" y="176" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="middle">of 365</text>
 <text x="214" y="104" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73">First four weeks</text>
 <rect x="214" y="118" width="12" height="12" rx="3.5" fill="#AF52DE"/>
@@ -18,7 +18,7 @@
 <rect x="310" y="118" width="12" height="12" rx="3.5" fill="#AF52DE"/>
 <rect x="214" y="134" width="12" height="12" rx="3.5" fill="#AF52DE"/>
 <rect x="230" y="134" width="12" height="12" rx="3.5" fill="#AF52DE"/>
-<rect x="246" y="134" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
+<rect x="246" y="134" width="12" height="12" rx="3.5" fill="#AF52DE"/>
 <rect x="262" y="134" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
 <rect x="278" y="134" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
 <rect x="294" y="134" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
@@ -37,6 +37,6 @@
 <rect x="278" y="166" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
 <rect x="294" y="166" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
 <rect x="310" y="166" width="12" height="12" rx="3.5" fill="#F2F2F7"/>
-<text x="214" y="212" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73">356 days to go</text>
+<text x="214" y="212" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73">355 days to go</text>
 <text x="28" y="246" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#6E6E73" text-anchor="start">counted from repositories tagged with a day number</text>
 </svg>
