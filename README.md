@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 10 of 365** — most recently [keel](https://github.com/isharmamudit/keel).
+**Day 11 of 365** — most recently [whencron](https://github.com/isharmamudit/whencron).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -86,6 +86,7 @@ are typed in by hand.
 | `008` | **[span](https://github.com/isharmamudit/span)** · [live](https://isharmamudit.github.io/span/) | Linear algebra written from scratch — LU, QR, SVD, eigenvalues, zero dependencies — with the geometry made visible. | `JavaScript` |
 | `009` | **[thompson](https://github.com/isharmamudit/thompson)** · [live](https://isharmamudit.github.io/thompson/) | A regular expression engine that cannot catastrophically backtrack — Thompson NFA construction, zero dependencies, with the state machine made visible. | `JavaScript` |
 | `010` | **[keel](https://github.com/isharmamudit/keel)** | A small SQL database in pure Python that survives being killed: B+tree, write-ahead log, and 1,000 simulated power failures with zero lost commits. | `Python` |
+| `011` | **[whencron](https://github.com/isharmamudit/whencron)** | Explains what a cron expression means in plain English and shows when it next runs, including the day-of-month/day-of-week OR rule everyone gets wrong. | `Python` |
 
 <!-- CHALLENGE:END -->
 
