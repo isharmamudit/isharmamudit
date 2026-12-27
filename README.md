@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 11 of 365** — most recently [whencron](https://github.com/isharmamudit/whencron).
+**Day 12 of 365** — most recently [glyf](https://github.com/isharmamudit/glyf).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -87,6 +87,7 @@ are typed in by hand.
 | `009` | **[thompson](https://github.com/isharmamudit/thompson)** · [live](https://isharmamudit.github.io/thompson/) | A regular expression engine that cannot catastrophically backtrack — Thompson NFA construction, zero dependencies, with the state machine made visible. | `JavaScript` |
 | `010` | **[keel](https://github.com/isharmamudit/keel)** | A small SQL database in pure Python that survives being killed: B+tree, write-ahead log, and 1,000 simulated power failures with zero lost commits. | `Python` |
 | `011` | **[whencron](https://github.com/isharmamudit/whencron)** | Explains what a cron expression means in plain English and shows when it next runs, including the day-of-month/day-of-week OR rule everyone gets wrong. | `Python` |
+| `012` | **[glyf](https://github.com/isharmamudit/glyf)** · [live](https://isharmamudit.github.io/glyf/) | A TrueType font parser and anti-aliased rasteriser written from scratch in JavaScript, with no dependencies. | `JavaScript` |
 
 <!-- CHALLENGE:END -->
 
