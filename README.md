@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 13 of 365** — most recently [keelhaul](https://github.com/isharmamudit/keelhaul).
+**Day 14 of 365** — most recently [oscillate](https://github.com/isharmamudit/oscillate).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -89,6 +89,7 @@ are typed in by hand.
 | `011` | **[whencron](https://github.com/isharmamudit/whencron)** | Explains what a cron expression means in plain English and shows when it next runs, including the day-of-month/day-of-week OR rule everyone gets wrong. | `Python` |
 | `012` | **[glyf](https://github.com/isharmamudit/glyf)** · [live](https://isharmamudit.github.io/glyf/) | A TrueType font parser and anti-aliased rasteriser written from scratch in JavaScript, with no dependencies. | `JavaScript` |
 | `013` | **[keelhaul](https://github.com/isharmamudit/keelhaul)** | A replicated log in Go and a deterministic simulator that partitions, drops and duplicates messages until it breaks. | `Go` |
+| `014` | **[oscillate](https://github.com/isharmamudit/oscillate)** | A polyphonic synthesiser with no Web Audio nodes in it: every sample computed by hand, measured at 23.3 dB mean alias rejection. | `JavaScript` |
 
 <!-- CHALLENGE:END -->
 
