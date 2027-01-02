@@ -72,7 +72,7 @@ are typed in by hand.
 
 <!-- CHALLENGE:START -->
 
-**Day 14 of 365** — most recently [oscillate](https://github.com/isharmamudit/oscillate).
+**Day 15 of 365** — most recently [coalesce](https://github.com/isharmamudit/coalesce).
 
 | Day | Repository | What it is | |
 | ---: | --- | --- | --- |
@@ -90,6 +90,7 @@ are typed in by hand.
 | `012` | **[glyf](https://github.com/isharmamudit/glyf)** · [live](https://isharmamudit.github.io/glyf/) | A TrueType font parser and anti-aliased rasteriser written from scratch in JavaScript, with no dependencies. | `JavaScript` |
 | `013` | **[keelhaul](https://github.com/isharmamudit/keelhaul)** | A replicated log in Go and a deterministic simulator that partitions, drops and duplicates messages until it breaks. | `Go` |
 | `014` | **[oscillate](https://github.com/isharmamudit/oscillate)** | A polyphonic synthesiser with no Web Audio nodes in it: every sample computed by hand, measured at 23.3 dB mean alias rejection. | `JavaScript` |
+| `015` | **[coalesce](https://github.com/isharmamudit/coalesce)** | A memory allocator written from scratch in C, with a heap checker, a pattern-verifying fuzzer, and nine injected bugs it must catch. | `C` |
 
 <!-- CHALLENGE:END -->
 
